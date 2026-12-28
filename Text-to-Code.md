@@ -4,6 +4,12 @@
 
 
 
+### 9ROUTERX
+
+9RouterX; tek bir Go binary'si olarak çalışan, kendi sunucunuzda barındırdığınız açık kaynaklı bir LLM ağ geçididir. Claude Code, Codex, Cursor ve Cline'ı 416 sağlayıcı girdisine ve 248 ücretsiz modele (24'ü anahtarsız) otomatik yedekleme ve anahtar başına bütçeyle yönlendirir.
+
+9RouterX yapay zeka aracına dair daha fazla bilgi almak için https://github.com/yanstd888/9routerx web sitesini ziyaret edin.
+
 ### REPLIT GENERATE CODE 
 Tarayıcı üzerinden kullanılabilir. Replit Generate Code bulut üzerinden depolama sağlar. 
 
