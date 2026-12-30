@@ -382,6 +382,7 @@ Son yıllarda yükselişte olan ve gelecekte muhtemelen hemen hemen her alanda k
   * [NAMECHEAP](https://github.com/TRA-Tech/awesome-artificial-intelligence-tools/blob/main/Text-to-Text.md#namecheap)
   * [TRYPENCIL](https://github.com/TRA-Tech/awesome-artificial-intelligence-tools/blob/main/Text-to-Text.md#trypencil)
   * [MAILCHIMP](https://github.com/TRA-Tech/awesome-artificial-intelligence-tools/blob/main/Text-to-Text.md#mailchimp)
+*[Seb AI](https://sebaioffical.lovable.app) - Free AI chat with free models S1 Mini/S1/S1 Pro/S2/Coder/S3 and premium S4/S4.1, no sign-up needed, API with tools and reasoning supported, models trained by Seb AI Inc.
 
 ### Metinleri Yapay Zeka Araçları Sayesinde Robot Animasyonlarına Çevirin
 > Text to Motion
